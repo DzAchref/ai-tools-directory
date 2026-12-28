@@ -1,4 +1,5 @@
 [
+  {"id": "lobbyclip", "name": "LobbyClip", "category": "Video", "description": "Creates short AI duo videos from two photos of friends, couples or pets. Paid one-time credits from $4.99; limited Google-sign-in trial has time-window, capacity and availability conditions.", "pricing": "paid", "rating": "Not rated", "website": "https://www.lobbyclip.com/", "icon": "LC", "iconBg": "linear-gradient(135deg, #7C3AED, #A855F7)", "tags": ["photo-to-video", "duo-video", "friends", "couples", "pets"], "featured": false, "dateAdded": "2026-12-28"},
   {
     "id": "chatgpt",
     "name": "ChatGPT",
